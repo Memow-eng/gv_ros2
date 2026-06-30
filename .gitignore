@@ -1,0 +1,16 @@
+build/
+install/
+log/
+.colcon/
+
+*.pyc
+__pycache__/
+
+.vscode/
+.idea/
+*.swp
+*~
+
+*.bag
+*.db3
+*.log

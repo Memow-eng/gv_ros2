@@ -1,0 +1,29 @@
+---
+
+### camera config
+
+# open depth streame
+depth_stream_switch: true
+# open ir streame
+ir_stream_switch: false
+# open ir rect stream
+ir_rect_stream_switch: false  
+# opencv color streame
+color_stream_switch: true
+
+# publish ir raw image
+publish_ir_raw_image: false
+# publish pointcloud
+publish_pointcloud: true
+
+# bandwidth
+band_width: 3060
+#IRPower
+ir_power: 1000 # 1000(default)
+#ir_switch
+ir_switch: true
+
+# max distance
+max_distance: 4.0
+
+
